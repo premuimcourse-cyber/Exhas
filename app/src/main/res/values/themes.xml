@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Exhas" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/exhas_bg</item>
+        <item name="android:statusBarColor">@color/exhas_bg</item>
+        <item name="android:navigationBarColor">@color/exhas_bg</item>
+    </style>
+</resources>
